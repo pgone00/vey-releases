@@ -11,12 +11,14 @@ Official website: **[withvey.com](https://withvey.com/?utm_source=github_release
 | Platform | Product | Version | Signing & Verification | Download |
 |---|---|---|---|---|
 | **macOS** *(Apple Silicon, macOS 14+)* | **Vey Host** *(Free)* | `1.0 (215)` | Developer ID signed & Apple notarized | [Download Mac Host ZIP](https://withvey.com/downloads/mac-host/215) |
-| **Windows** *(Windows 10 / 11 x64)* | **Vey** *(Free)* | `1.0.0.184` | Authenticode signed | [Download Vey for Windows](https://withvey.com/downloads/windows-client/184) |
-| **Windows** *(Windows 10 / 11 x64)* | **Vey Host** *(Free)* | `1.0.0.184` | Authenticode signed | [Download Windows Host](https://withvey.com/downloads/windows-host/184) |
-| **iOS & iPadOS** *(iOS / iPadOS 18+)* | **Vey** *(One-time purchase)* | `1.0` | Apple App Store *(Universal Purchase)* | [App Store](https://apps.apple.com/app/id6836623215) |
-| **Android** *(Android 10+)* | **Vey** *(One-time purchase)* | `1.0` | Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.vey.remote) |
+| **Windows** *(Windows 10 / 11 x64)* | **Vey** *(Free)* | `1.0.0.185` | Authenticode signed | [Download Vey for Windows](https://withvey.com/downloads/windows-client/185) |
+| **Windows** *(Windows 10 / 11 x64)* | **Vey Host** *(Free)* | `1.0.0.185` | Authenticode signed | [Download Windows Host](https://withvey.com/downloads/windows-host/185) |
+| **iOS & iPadOS** *(iOS / iPadOS 16+)* | **Vey** *($6.99 one-time)* | `1.0` | Apple App Store *(Universal Purchase)* | [App Store](https://apps.apple.com/app/id6836623215) |
+| **Android** *(Android 10+)* | **Vey** *($1.69 one-time)* | `1.0` | Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.vey.remote) |
 
-> **macOS Client:** Apple Universal Purchase (iPhone · iPad · Mac) — releasing on the Mac App Store following App Store review.
+> **macOS Client:** Apple Universal Purchase (iPhone · iPad · Mac, $6.99 one-time) — releasing on the Mac App Store following App Store review. Regional store pricing may vary.
+>
+> **Homebrew (macOS Host):** `brew install --cask pgone00/vey/vey-host`
 
 ---
 
@@ -26,10 +28,10 @@ Every release includes a `SHA256SUMS.txt` file alongside the signed installer bi
 
 - `Vey-Host-1.0-215-macOS-arm64.zip`
   `8fcfb5c9628f22235e468537a1a5d91cb630aa2e6d216cccc29ee35b85f59341`
-- `Vey-1.0.0.184-Windows-x64-Setup.exe`
-  `368a858b0f491515d201f526ecd162781e0e7a7643e7d1cd11c8e5fd81727322`
-- `Vey-Host-1.0.0.184-Windows-x64-Setup.exe`
-  `107874811a599961ae89076eeb4f5d1938b828a9d62eb59ffb8498c7877c7c17`
+- `Vey-1.0.0.185-Windows-x64-Setup.exe`
+  `c163f9079a7fdc8ca37bbf37e23c472f456c335108e2d5b0b98dc3db8c15efca`
+- `Vey-Host-1.0.0.185-Windows-x64-Setup.exe`
+  `4748b13c3de0561e7a668a1cd5c23174ff6309abacd379a4cfa0f33a0b30a69d`
 
 Verify on macOS / Linux:
 ```sh
@@ -38,7 +40,7 @@ shasum -a 256 Vey-Host-1.0-215-macOS-arm64.zip
 
 Verify on Windows PowerShell:
 ```powershell
-Get-FileHash .\Vey-1.0.0.184-Windows-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\Vey-1.0.0.185-Windows-x64-Setup.exe -Algorithm SHA256
 ```
 
 ---
